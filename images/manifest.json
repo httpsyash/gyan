@@ -1,0 +1,302 @@
+{
+  "gp-1200": [
+    "images/gp-1200/gp-1200-01.jpg",
+    "images/gp-1200/gp-1200-02.jpg"
+  ],
+  "gp-200-airless-sprayer": [
+    "images/gp-200-airless-sprayer/gp-200-airless-sprayer-01.jpg"
+  ],
+  "gp-400": [
+    "images/gp-400/gp-400-01.jpg",
+    "images/gp-400/gp-400-02.jpg",
+    "images/gp-400/gp-400-03.jpg",
+    "images/gp-400/gp-400-04.jpg"
+  ],
+  "gp-970-electric": [
+    "images/gp-970-electric/gp-970-electric-01.jpg"
+  ],
+  "gp-dry-wall-sander-7-inch": [
+    "images/gp-dry-wall-sander-7-inch/gp-dry-wall-sander-7-inch-01.jpg",
+    "images/gp-dry-wall-sander-7-inch/gp-dry-wall-sander-7-inch-02.jpg"
+  ],
+  "gp5500-road-marking-machine": [
+    "images/gp5500-road-marking-machine/gp5500-road-marking-machine-01.jpg",
+    "images/gp5500-road-marking-machine/gp5500-road-marking-machine-02.jpg",
+    "images/gp5500-road-marking-machine/gp5500-road-marking-machine-03.jpg"
+  ],
+  "laser-distance-meter": [
+    "images/laser-distance-meter/laser-distance-meter-01.png"
+  ],
+  "laser-leveller": [
+    "images/laser-leveller/laser-leveller-01.png",
+    "images/laser-leveller/laser-leveller-02.jpg",
+    "images/laser-leveller/laser-leveller-03.png"
+  ],
+  "bull-float": [
+    "images/bull-float/bull-float-01.jpg",
+    "images/bull-float/bull-float-02.jpg"
+  ],
+  "gw42j-rebar-bender": [
+    "images/gw42j-rebar-bender/gw42j-rebar-bender-01.jpg",
+    "images/gw42j-rebar-bender/gw42j-rebar-bender-02.jpg"
+  ],
+  "mini-crane": [
+    "images/mini-crane/mini-crane-01.jpg",
+    "images/mini-crane/mini-crane-02.jpg"
+  ],
+  "plate-compactor": [
+    "images/plate-compactor/plate-compactor-01.jpg",
+    "images/plate-compactor/plate-compactor-02.jpg"
+  ],
+  "power-trowel": [
+    "images/power-trowel/power-trowel-01.jpg",
+    "images/power-trowel/power-trowel-02.jpg",
+    "images/power-trowel/power-trowel-03.jpg",
+    "images/power-trowel/power-trowel-04.png",
+    "images/power-trowel/power-trowel-05.jpg",
+    "images/power-trowel/power-trowel-06.jpg",
+    "images/power-trowel/power-trowel-07.jpg"
+  ],
+  "road-cutter-gp": [
+    "images/road-cutter-gp/road-cutter-gp-01.jpg",
+    "images/road-cutter-gp/road-cutter-gp-02.jpg"
+  ],
+  "tamping-rammer": [
+    "images/tamping-rammer/tamping-rammer-01.jpg",
+    "images/tamping-rammer/tamping-rammer-02.jpg",
+    "images/tamping-rammer/tamping-rammer-03.jpg",
+    "images/tamping-rammer/tamping-rammer-04.jpg",
+    "images/tamping-rammer/tamping-rammer-05.jpg",
+    "images/tamping-rammer/tamping-rammer-06.jpg"
+  ],
+  "ed630a-earth-auger": [
+    "images/ed630a-earth-auger/ed630a-earth-auger-01.jpg"
+  ],
+  "767-knapsack": [
+    "images/767-knapsack/767-knapsack-01.jpg"
+  ],
+  "agri-drone-10-lt": [
+    "images/agri-drone-10-lt/agri-drone-10-lt-01.jpg",
+    "images/agri-drone-10-lt/agri-drone-10-lt-02.jpg"
+  ],
+  "gp-brushcutter-4-stroke": [
+    "images/gp-brushcutter-4-stroke/gp-brushcutter-4-stroke-01.jpg",
+    "images/gp-brushcutter-4-stroke/gp-brushcutter-4-stroke-02.jpg"
+  ],
+  "gp-cutter-head": [
+    "images/gp-cutter-head/gp-cutter-head-01.jpg",
+    "images/gp-cutter-head/gp-cutter-head-02.jpg",
+    "images/gp-cutter-head/gp-cutter-head-03.jpg",
+    "images/gp-cutter-head/gp-cutter-head-04.jpg"
+  ],
+  "gp-electric-lawnmower": [
+    "images/gp-electric-lawnmower/gp-electric-lawnmower-01.jpg",
+    "images/gp-electric-lawnmower/gp-electric-lawnmower-02.jpg",
+    "images/gp-electric-lawnmower/gp-electric-lawnmower-03.jpg",
+    "images/gp-electric-lawnmower/gp-electric-lawnmower-04.jpg"
+  ],
+  "gyan-2bd-lawn-mower": [
+    "images/gyan-2bd-lawn-mower/gyan-2bd-lawn-mower-01.jpg",
+    "images/gyan-2bd-lawn-mower/gyan-2bd-lawn-mower-02.jpg"
+  ],
+  "gyan-premium-lawnmower": [
+    "images/gyan-premium-lawnmower/gyan-premium-lawnmower-01.jpg",
+    "images/gyan-premium-lawnmower/gyan-premium-lawnmower-02.jpg",
+    "images/gyan-premium-lawnmower/gyan-premium-lawnmower-03.jpg",
+    "images/gyan-premium-lawnmower/gyan-premium-lawnmower-04.jpg",
+    "images/gyan-premium-lawnmower/gyan-premium-lawnmower-05.jpg",
+    "images/gyan-premium-lawnmower/gyan-premium-lawnmower-06.jpg",
+    "images/gyan-premium-lawnmower/gyan-premium-lawnmower-07.jpg",
+    "images/gyan-premium-lawnmower/gyan-premium-lawnmower-08.jpg",
+    "images/gyan-premium-lawnmower/gyan-premium-lawnmower-09.jpg",
+    "images/gyan-premium-lawnmower/gyan-premium-lawnmower-10.jpg",
+    "images/gyan-premium-lawnmower/gyan-premium-lawnmower-11.jpg"
+  ],
+  "l-6010a-hedge-trimmer": [
+    "images/l-6010a-hedge-trimmer/l-6010a-hedge-trimmer-01.jpg"
+  ],
+  "tiller-gp1000a": [
+    "images/tiller-gp1000a/tiller-gp1000a-01.jpg",
+    "images/tiller-gp1000a/tiller-gp1000a-02.jpg",
+    "images/tiller-gp1000a/tiller-gp1000a-03.jpg"
+  ],
+  "rc630-mini-tiller": [
+    "images/rc630-mini-tiller/rc630-mini-tiller-01.jpg",
+    "images/rc630-mini-tiller/rc630-mini-tiller-02.jpg",
+    "images/rc630-mini-tiller/rc630-mini-tiller-03.jpg"
+  ],
+  "double-barrel-fogger": [
+    "images/double-barrel-fogger/double-barrel-fogger-01.jpg"
+  ],
+  "ts35a-stainless-steel-fogging": [
+    "images/ts35a-stainless-steel-fogging/ts35a-stainless-steel-fogging-01.jpg",
+    "images/ts35a-stainless-steel-fogging/ts35a-stainless-steel-fogging-02.jpg"
+  ],
+  "gp-4-car-washer": [
+    "images/gp-4-car-washer/gp-4-car-washer-01.jpg",
+    "images/gp-4-car-washer/gp-4-car-washer-02.jpg",
+    "images/gp-4-car-washer/gp-4-car-washer-03.png",
+    "images/gp-4-car-washer/gp-4-car-washer-04.jpg",
+    "images/gp-4-car-washer/gp-4-car-washer-05.png"
+  ],
+  "gp-8-car-washer": [
+    "images/gp-8-car-washer/gp-8-car-washer-01.jpg",
+    "images/gp-8-car-washer/gp-8-car-washer-02.jpg"
+  ],
+  "63-200-mm-manual-hdpe-jointing": [
+    "images/63-200-mm-manual-hdpe-jointing/63-200-mm-manual-hdpe-jointing-01.jpg",
+    "images/63-200-mm-manual-hdpe-jointing/63-200-mm-manual-hdpe-jointing-02.jpg",
+    "images/63-200-mm-manual-hdpe-jointing/63-200-mm-manual-hdpe-jointing-03.jpg"
+  ],
+  "alpha-generator": [
+    "images/alpha-generator/alpha-generator-01.jpg",
+    "images/alpha-generator/alpha-generator-02.jpg",
+    "images/alpha-generator/alpha-generator-03.jpg"
+  ],
+  "honda-generator-3kv": [
+    "images/honda-generator-3kv/honda-generator-3kv-01.jpg",
+    "images/honda-generator-3kv/honda-generator-3kv-02.jpg",
+    "images/honda-generator-3kv/honda-generator-3kv-03.jpg"
+  ],
+  "abrasive-cutting-wheel-125mm": [
+    "images/abrasive-cutting-wheel-125mm/abrasive-cutting-wheel-125mm-01.jpg",
+    "images/abrasive-cutting-wheel-125mm/abrasive-cutting-wheel-125mm-02.jpg"
+  ],
+  "abrasive-cutting-wheel-14-inch": [
+    "images/abrasive-cutting-wheel-14-inch/abrasive-cutting-wheel-14-inch-01.jpg",
+    "images/abrasive-cutting-wheel-14-inch/abrasive-cutting-wheel-14-inch-02.jpg"
+  ],
+  "abrasive-marble-cutter-4-inch": [
+    "images/abrasive-marble-cutter-4-inch/abrasive-marble-cutter-4-inch-01.jpg",
+    "images/abrasive-marble-cutter-4-inch/abrasive-marble-cutter-4-inch-02.jpg",
+    "images/abrasive-marble-cutter-4-inch/abrasive-marble-cutter-4-inch-03.jpg"
+  ],
+  "cutting-abrasive-range": [
+    "images/cutting-abrasive-range/cutting-abrasive-range-01.jpg",
+    "images/cutting-abrasive-range/cutting-abrasive-range-02.jpg",
+    "images/cutting-abrasive-range/cutting-abrasive-range-03.jpg",
+    "images/cutting-abrasive-range/cutting-abrasive-range-04.jpg"
+  ],
+  "abrasive-velcro-disc": [
+    "images/abrasive-velcro-disc/abrasive-velcro-disc-01.jpg",
+    "images/abrasive-velcro-disc/abrasive-velcro-disc-02.jpg",
+    "images/abrasive-velcro-disc/abrasive-velcro-disc-03.jpg",
+    "images/abrasive-velcro-disc/abrasive-velcro-disc-04.jpg",
+    "images/abrasive-velcro-disc/abrasive-velcro-disc-05.jpg",
+    "images/abrasive-velcro-disc/abrasive-velcro-disc-06.jpg",
+    "images/abrasive-velcro-disc/abrasive-velcro-disc-07.jpg"
+  ],
+  "chain-block": [
+    "images/chain-block/chain-block-01.jpg",
+    "images/chain-block/chain-block-02.jpg"
+  ],
+  "pallet-truck": [
+    "images/pallet-truck/pallet-truck-01.jpg",
+    "images/pallet-truck/pallet-truck-02.jpg",
+    "images/pallet-truck/pallet-truck-03.jpg"
+  ],
+  "gp-970-petrol": [
+    "images/gp-970-petrol/gp-970-petrol-01.jpg"
+  ],
+  "gp410-induction": [
+    "images/gp410-induction/gp410-induction-01.jpg"
+  ],
+  "putty-roller": [
+    "images/putty-roller/putty-roller-01.jpg"
+  ],
+  "bending-machine-gf20": [
+    "images/bending-machine-gf20/bending-machine-gf20-01.jpg"
+  ],
+  "concrete-mixer": [
+    "images/concrete-mixer/concrete-mixer-01.jpg"
+  ],
+  "gq42j-rebar-cutter": [
+    "images/gq42j-rebar-cutter/gq42j-rebar-cutter-01.jpg",
+    "images/gq42j-rebar-cutter/gq42j-rebar-cutter-02.jpg"
+  ],
+  "screed-vibrator-gp": [
+    "images/screed-vibrator-gp/screed-vibrator-gp-01.jpg"
+  ],
+  "gp-leaf-blower": [
+    "images/gp-leaf-blower/gp-leaf-blower-01.jpg"
+  ],
+  "gp-petrol-lawnmower": [
+    "images/gp-petrol-lawnmower/gp-petrol-lawnmower-01.jpg",
+    "images/gp-petrol-lawnmower/gp-petrol-lawnmower-02.jpg"
+  ],
+  "gyan-3sd-lawn-mower": [
+    "images/gyan-3sd-lawn-mower/gyan-3sd-lawn-mower-01.jpg"
+  ],
+  "ss-2200-double-barrel": [
+    "images/ss-2200-double-barrel/ss-2200-double-barrel-01.jpg"
+  ],
+  "super-3000-mini-fogging": [
+    "images/super-3000-mini-fogging/super-3000-mini-fogging-01.jpg"
+  ],
+  "arc-250": [
+    "images/arc-250/arc-250-01.jpg"
+  ],
+  "arc-315": [
+    "images/arc-315/arc-315-01.jpg"
+  ],
+  "arc-400h": [
+    "images/arc-400h/arc-400h-01.jpg"
+  ],
+  "mig250y": [
+    "images/mig250y/mig250y-01.jpg"
+  ],
+  "welding-machines-catalogue": [
+    "images/welding-machines-catalogue/welding-machines-catalogue-01.jpg"
+  ],
+  "4-hp-car-washer": [
+    "images/4-hp-car-washer/4-hp-car-washer-01.jpg"
+  ],
+  "car-washer-range": [
+    "images/car-washer-range/car-washer-range-01.jpg"
+  ],
+  "electro-fusion-315": [
+    "images/electro-fusion-315/electro-fusion-315-01.jpg"
+  ],
+  "gp-1000": [
+    "images/gp-1000/gp-1000-01.jpg"
+  ],
+  "ed630-earth-auger": [
+    "images/ed630-earth-auger/ed630-earth-auger-01.jpg"
+  ],
+  "fogger-kit-with-timer": [
+    "images/fogger-kit-with-timer/fogger-kit-with-timer-01.jpg"
+  ],
+  "jonathan-brushcutter-knapsack": [
+    "images/jonathan-brushcutter-knapsack/jonathan-brushcutter-knapsack-01.jpg"
+  ],
+  "gp-water-pump-3-inch": [
+    "images/gp-water-pump-3-inch/gp-water-pump-3-inch-01.jpg"
+  ],
+  "gyan-2sd-lawn-mower": [
+    "images/gyan-2sd-lawn-mower/gyan-2sd-lawn-mower-01.jpeg"
+  ],
+  "gyan-3bd-lawn-mower": [
+    "images/gyan-3bd-lawn-mower/gyan-3bd-lawn-mower-01.jpeg"
+  ],
+  "120k-thermal-fogging-machine": [
+    "images/120k-thermal-fogging-machine/120k-thermal-fogging-machine-01.jpeg"
+  ],
+  "arc-400m": [
+    "images/arc-400m/arc-400m-01.jpg"
+  ],
+  "90-315-mm-hydraulic-jointing-machine": [
+    "images/90-315-mm-hydraulic-jointing-machine/90-315-mm-hydraulic-jointing-machine-01.jpg"
+  ],
+  "bosch-grey-tool": [
+    "images/bosch-grey-tool/bosch-grey-tool-01.jpg"
+  ],
+  "csh-generator": [
+    "images/csh-generator/csh-generator-01.jpg"
+  ],
+  "shutter-motor": [
+    "images/shutter-motor/shutter-motor-01.jpg"
+  ],
+  "gp-9-inch-wall-sander": [
+    "images/gp-9-inch-wall-sander/gp-9-inch-wall-sander-01.jpg"
+  ]
+}
